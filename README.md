@@ -577,6 +577,7 @@
 | 2025 | 500xCompressor: Generalized Prompt Compression for Large Language Models | AAAI 2025 | [Link](https://arxiv.org/abs/2408.03094) | N/A |
 | 2024 | Hierarchical and Dynamic Prompt Compression for Efficient Zero-shot API Usage | EACL 2024 Findings | [Link](https://aclanthology.org/2024.findings-eacl.143/) | N/A |
 | 2024 | Style-Compress: An LLM-Based Prompt Compression Framework Considering Task-Specific Styles | EMNLP 2024 Findings | [Link](https://aclanthology.org/2024.findings-emnlp.851/) | N/A |
+| 2026 | LensVLM: Selective Context Expansion for Compressed Visual Representation of Text | NeurIPS 2026 | [Link](https://arxiv.org/abs/2605.07019) | [Link](https://github.com/apple-aiml-research/ml-lensvlm) ![](https://img.shields.io/github/stars/apple-aiml-research/ml-lensvlm.svg?style=social) |
 
 ---
 
