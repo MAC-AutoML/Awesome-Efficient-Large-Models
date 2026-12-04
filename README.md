@@ -577,6 +577,7 @@
 | 2025 | 500xCompressor: Generalized Prompt Compression for Large Language Models | AAAI 2025 | [Link](https://arxiv.org/abs/2408.03094) | N/A |
 | 2024 | Hierarchical and Dynamic Prompt Compression for Efficient Zero-shot API Usage | EACL 2024 Findings | [Link](https://aclanthology.org/2024.findings-eacl.143/) | N/A |
 | 2024 | Style-Compress: An LLM-Based Prompt Compression Framework Considering Task-Specific Styles | EMNLP 2024 Findings | [Link](https://aclanthology.org/2024.findings-emnlp.851/) | N/A |
+| 2025 | Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals | NeurIPS 2025 | [Link](https://arxiv.org/abs/2502.01025) | [Link](https://github.com/ruoyuxie/when-to-stop) ![](https://img.shields.io/github/stars/ruoyuxie/when-to-stop.svg?style=social) |
 
 ---
 
